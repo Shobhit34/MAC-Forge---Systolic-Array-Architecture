@@ -1,4 +1,3 @@
-`timescale 1ns / 1ps
 
 module proc_element_ws #(parameter WIDTH = 8) (
     input clk,
